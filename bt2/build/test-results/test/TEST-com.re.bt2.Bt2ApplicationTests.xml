@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.re.bt2.Bt2ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-27T00:19:11.889Z" hostname="DESKTOP-UQIMPF5" time="2.096">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.re.bt2.Bt2ApplicationTests" time="0.526"/>
+  <system-out><![CDATA[07:19:12.077 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.re.bt2.Bt2ApplicationTests]: Bt2ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:19:12.201 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.re.bt2.Bt2Application for test class com.re.bt2.Bt2ApplicationTests
+07:19:12.291 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.re.bt2.Bt2ApplicationTests]: Bt2ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:19:12.293 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.re.bt2.Bt2Application for test class com.re.bt2.Bt2ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-27T07:19:12.615+07:00  INFO 2520 --- [bt2] [    Test worker] com.re.bt2.Bt2ApplicationTests           : Starting Bt2ApplicationTests using Java 17.0.12 with PID 2520 (started by LEGION in C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\IT211-Java_Web_Service-K24\ss4\bt2)
+2026-05-27T07:19:12.617+07:00  INFO 2520 --- [bt2] [    Test worker] com.re.bt2.Bt2ApplicationTests           : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T07:19:13.447+07:00  INFO 2520 --- [bt2] [    Test worker] com.re.bt2.Bt2ApplicationTests           : Started Bt2ApplicationTests in 1.09 seconds (process running for 2.32)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
